@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biotech Beyond Borders</title>
+
+    <style>
+        :root {
+            --forest: #294637;
+            --sage: #9caf88;
+            --mist: #dce4d5;
+            --ivory: #f7f6ed;
+            --charcoal: #303830;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--ivory);
+            color: var(--charcoal);
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 24px 7%;
+            border-bottom: 1px solid #c8d0c1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 23px;
+            color: var(--forest);
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--forest);
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            padding: 100px 10%;
+            background: var(--mist);
+            text-align: center;
+        }
+
+        .eyebrow {
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--forest);
+        }
+
+        h1, h2, h3 {
+            font-family: Georgia, serif;
+            color: var(--forest);
+            font-weight: normal;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            line-height: 1.1;
+            margin: 25px 0;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: 20px auto 35px;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 28px;
+            background: var(--forest);
+            color: white;
+            text-decoration: none;
+            border-radius: 3px;
+        }
+
+        .button:hover {
+            background: #40634e;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        h2 {
+            font-size: 36px;
+            margin-top: 0;
+        }
+
+        .intro {
+            max-width: 750px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .section-title {
+            text-align: center;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 24px;
+            max-width: 1200px;
+            margin: 35px auto 0;
+        }
+
+        .card {
+            padding: 32px;
+            border: 1px solid #b9c7b3;
+            background: #fffef8;
+            border-radius: 5px;
+        }
+
+        .card h3 {
+            font-size: 26px;
+        }
+
+        .number {
+            font-family: Georgia, serif;
+            font-size: 32px;
+            color: #637d58;
+        }
+
+        .languages {
+            background: var(--mist);
+            text-align: center;
+        }
+
+        .language-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .language {
+            padding: 10px 24px;
+            border: 1px solid var(--forest);
+            border-radius: 3px;
+        }
+
+        footer {
+            background: var(--forest);
+            color: var(--ivory);
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Biotech Beyond Borders</div>
+
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#research">Research</a>
+            <a href="#europe">Across Borders</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="eyebrow">
+                Science · Language · Discovery
+            </div>
+
+            <h1>Science has no borders.</h1>
+
+            <p>
+                Bridging biotechnology, language, and culture
+                through accessible education, independent
+                research, and international perspectives.
+            </p>
+
+            <a class="button" href="#explore">
+                Explore Biotechnology
+            </a>
+        </section>
+
+        <section id="about">
+            <div class="intro">
+                <div class="eyebrow">Our Mission</div>
+
+                <h2>Making science accessible.</h2>
+
+                <p>
+                    Biotech Beyond Borders is an independent,
+                    student-led initiative dedicated to making
+                    biotechnology accessible across languages
+                    and cultures.
+                </p>
+
+                <p>
+                    By connecting scientific education with
+                    multilingual perspectives, this project
+                    aims to encourage curiosity, understanding,
+                    and appreciation for the science shaping
+                    our world.
+                </p>
+            </div>
+        </section>
+
+        <section id="explore">
+            <h2 class="section-title">
+                Discover. Understand. Connect.
+            </h2>
+
+            <div class="cards">
+
+                <article class="card" id="education">
+                    <div class="number">01</div>
+                    <h3>Education</h3>
+                    <p>
+                        Explore genetics, biotechnology,
+                        gene therapy, and modern scientific
+                        innovations through accessible
+                        educational articles.
+                    </p>
+                    <small>Articles coming soon.</small>
+                </article>
+
+                <article class="card" id="research">
+                    <div class="number">02</div>
+                    <h3>Research</h3>
+                    <p>
+                        Follow independent bioinformatics
+                        research exploring biological data,
+                        genetic similarities, and the
+                        relationship between biology and
+                        technology.
+                    </p>
+                    <small>Research in development.</small>
+                </article>
+
+                <article class="card" id="europe">
+                    <div class="number">03</div>
+                    <h3>Across Borders</h3>
+                    <p>
+                        Discover biotechnology through
+                        international perspectives, with
+                        a special focus on Germany, Poland,
+                        and the United States.
+                    </p>
+                    <small>International content coming soon.</small>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="languages">
+            <div class="eyebrow">Beyond Language</div>
+
+            <h2>Three languages. One curiosity.</h2>
+
+            <p>
+                Science should be accessible regardless
+                of the language we speak.
+            </p>
+
+            <div class="language-list">
+                <div class="language">English</div>
+                <div class="language">Deutsch — Coming soon</div>
+                <div class="language">Polski — Coming soon</div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Biotech Beyond Borders</p>
+        <p>An independent, student-led biotechnology initiative.</p>
+        <p>&copy; 2026 Biotech Beyond Borders</p>
+    </footer>
+
+</body>
+</html>
